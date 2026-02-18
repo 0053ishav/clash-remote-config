@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "goblinBuilderEnabled": true,
+  "goblinLabEnabled": true,
+  "workForHireEvents": [
+    {
+      "startsAt": 1764576000000,
+      "endsAt": 1767168000000
+    }
+  ]
+}
